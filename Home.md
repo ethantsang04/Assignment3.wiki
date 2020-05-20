@@ -1,5 +1,5 @@
 
-<h1>Summary<h1>
+<h1>Summary</h1>
 Today, Mr.Hoel introduced us to criterion C of the assignment. He had us create a new repository on GitHub where we will store our code and make a daily wiki.
 <img src="coding.jpg">
 Daily Tasks:
